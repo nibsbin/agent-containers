@@ -1,0 +1,9 @@
+{
+  "name": "Node.js (agent)",
+  "build": {
+    "dockerfile": "../nodejs/Dockerfile",
+    "context": "../nodejs"
+  },
+  "workspaceFolder": "/workspace",
+  "remoteUser": "node"
+}
